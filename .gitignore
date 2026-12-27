@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+*.egg-info/
+invoiceflow-data.json
+invoiceflow-data.json.bak
+invoiceflow-config.json
+*.tmp
+.DS_Store
