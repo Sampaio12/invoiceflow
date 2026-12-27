@@ -1,0 +1,7 @@
+{
+  "business_name": "Nova Studio",
+  "currency": "USD",
+  "default_tax_percent": "10",
+  "default_due_days": 14,
+  "invoice_prefix": "INV"
+}

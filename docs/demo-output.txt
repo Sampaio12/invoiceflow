@@ -1,0 +1,17 @@
+Demo store: <temporary demo file>
+Nova Studio
+Invoice INV-2026-0001  [overdue]
+Issued: 2026-12-01   Due: 2026-12-15
+Bill to: Ana Ribeiro (Bright Retail)
+Email: ana@brightretail.example
+--------------------------------------------------------
+Website redesign                 x1   USD 2,400.00 USD 2,400.00
+Hosting setup                    x2     USD 150.00   USD 300.00
+--------------------------------------------------------
+Subtotal                                    USD 2,700.00
+Tax (10%)                                     USD 270.00
+TOTAL                                       USD 2,970.00
+Paid                                        USD 1,000.00
+BALANCE DUE                                 USD 1,970.00
+
+Summary: invoiced=USD 2,970.00 collected=USD 1,000.00 outstanding=USD 1,970.00
